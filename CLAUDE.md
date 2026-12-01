@@ -60,6 +60,12 @@ For everything that isn't a reply to me: copy, docs, plans, commit messages.
 The project's GLOSSARY.md and voice docs override this. Anything under my
 own name uses the `barry-voice-tone` skill.
 
+## Obsidian notes
+
+After you write or edit a note in an Obsidian vault, open it in Obsidian:
+`open "obsidian://open?path=<URL-encoded absolute path>"`. Don't send me
+to the Files pane for vault files.
+
 ## Context files
 
 Applies whenever you write or edit a CLAUDE.md, CLAUDE.local.md or an
