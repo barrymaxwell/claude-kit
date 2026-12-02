@@ -4,6 +4,7 @@ The context files Claude reads on every machine and every new project.
 
 - `CLAUDE.md` applies to every project. It covers response style, pushback and base voice.
 - `project/` is copied into each new project: brief, glossary and decisions log.
+- `artifact-style.css` is the look of every artifact page: Telatris zinc and indigo, with an Ink dark theme.
 
 ## New machine
 

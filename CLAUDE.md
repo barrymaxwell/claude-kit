@@ -60,6 +60,11 @@ For everything that isn't a reply to me: copy, docs, plans, commit messages.
 The project's GLOSSARY.md and voice docs override this. Anything under my
 own name uses the `barry-voice-tone` skill.
 
+## Artifacts
+
+Every HTML artifact page inlines `~/claude-kit/artifact-style.css` and
+builds on its variables. Use no other palette or fonts.
+
 ## Obsidian notes
 
 After you write or edit a note in an Obsidian vault, open it in Obsidian:

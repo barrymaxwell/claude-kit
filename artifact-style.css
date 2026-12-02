@@ -1,0 +1,94 @@
+/* Telatris artifact style: Ink.
+   Inline this whole file in the <style> of every artifact page, then build on its variables.
+   Load the fonts in <head>:
+   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap">
+
+   Indigo marks action only: buttons, links, focus, selection and the current item.
+   Headings, eyebrows, step numbers and icons stay neutral.
+   Status pills pair a -text with its own -soft.
+   600 is the heaviest weight. Text meets 4.5:1 on --bg, --card and --sunken in both themes.
+
+   Drawn from the Telatris Brand System (claude.ai/artifact/UpWuThzVXFy33q97XnFNfT):
+   zinc neutrals and the indigo accent. The dark theme is a near-neutral ink with a faint indigo tint.
+   The light accent is #4f46e5, since white text on the brand #6366f1 falls under 4.5:1. */
+
+:root {
+  color-scheme: light;
+
+  /* Surfaces */
+  --bg: #fafafa;            /* page */
+  --card: #ffffff;          /* cards, panels */
+  --sunken: #f4f4f5;        /* wells, code */
+  --hover: #f4f4f5;         /* row and ghost hover */
+  --line: #e4e4e7;          /* borders, rules */
+  --line-strong: #d4d4d8;   /* inputs, controls */
+
+  /* Text */
+  --ink: #18181b;           /* headings */
+  --text: #27272a;          /* body */
+  --text-2: #52525b;        /* supporting copy */
+  --muted: #6b6b74;         /* captions, meta, eyebrows */
+
+  /* Accent */
+  --accent: #4f46e5;        /* buttons, focus, current item */
+  --accent-hover: #4338ca;
+  --accent-text: #4338ca;   /* links, accent text */
+  --accent-soft: #eef2ff;   /* selected row, accent pill */
+  --accent-muted: #e0e7ff;  /* text selection */
+  --on-accent: #ffffff;     /* text on --accent */
+
+  /* Status */
+  --ok: #16a34a;     --ok-text: #15803d;     --ok-soft: #dcfce7;
+  --warn: #f59e0b;   --warn-text: #b45309;   --warn-soft: #fef3c7;
+  --danger: #dc2626; --danger-text: #b91c1c; --danger-soft: #fee2e2;
+
+  /* Shape and type */
+  --radius-sm: 4px;         /* buttons, inputs, code */
+  --radius: 6px;            /* cards, menus */
+  --radius-lg: 8px;         /* large cards */
+  --radius-full: 9999px;    /* pills */
+  --shadow: 0 2px 4px -1px rgba(24, 24, 27, 0.06), 0 4px 10px -2px rgba(24, 24, 27, 0.10);
+  --sans: "Geist", "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --mono: "Geist Mono", "JetBrains Mono", ui-monospace, "SF Mono", Menlo, monospace;
+}
+
+/* Ink */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --bg: #14161c; --card: #1c1d26; --sunken: #0f1016; --hover: #24262f;
+    --line: #2e303a; --line-strong: #3d3f4b;
+    --ink: #fafafa; --text: #e7e8eb; --text-2: #b8bac2; --muted: #93959e;
+    --accent: #818cf8; --accent-hover: #a5b4fc; --accent-text: #a5b4fc;
+    --accent-soft: #262942; --accent-muted: #2e3254; --on-accent: #18181b;
+    --ok-text: #4ade80; --ok-soft: #122b1e;
+    --warn-text: #fbbf24; --warn-soft: #2c2410;
+    --danger-text: #fb7185; --danger-soft: #2c1517;
+    --shadow: 0 8px 24px rgba(0, 0, 0, 0.45), 0 1px 3px rgba(0, 0, 0, 0.4);
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #14161c; --card: #1c1d26; --sunken: #0f1016; --hover: #24262f;
+  --line: #2e303a; --line-strong: #3d3f4b;
+  --ink: #fafafa; --text: #e7e8eb; --text-2: #b8bac2; --muted: #93959e;
+  --accent: #818cf8; --accent-hover: #a5b4fc; --accent-text: #a5b4fc;
+  --accent-soft: #262942; --accent-muted: #2e3254; --on-accent: #18181b;
+  --ok-text: #4ade80; --ok-soft: #122b1e;
+  --warn-text: #fbbf24; --warn-soft: #2c2410;
+  --danger-text: #fb7185; --danger-soft: #2c1517;
+  --shadow: 0 8px 24px rgba(0, 0, 0, 0.45), 0 1px 3px rgba(0, 0, 0, 0.4);
+}
+
+/* Base */
+body {
+  background: var(--bg); color: var(--text);
+  font-family: var(--sans); font-size: 15px; line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+h1, h2, h3 { color: var(--ink); font-weight: 600; line-height: 1.2; text-wrap: balance; }
+h1 { letter-spacing: -0.02em; }
+a { color: var(--accent-text); }
+code, pre, kbd { font-family: var(--mono); font-size: 0.9em; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+::selection { background: var(--accent-muted); }
