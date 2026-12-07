@@ -17,7 +17,7 @@ ln -sf ~/claude-kit/CLAUDE.md ~/.claude/CLAUDE.md
 ```
 
 ```bash
-mkdir -p ~/.claude/skills && ln -sfn ~/claude-kit/skills/meeting ~/.claude/skills/meeting && ln -sfn ~/claude-kit/skills/recap ~/.claude/skills/recap && ln -sfn ~/claude-kit/skills/close ~/.claude/skills/close && ln -sfn ~/claude-kit/skills/branches ~/.claude/skills/branches && ln -sfn ~/claude-kit/skills/where ~/.claude/skills/where && ln -sfn ~/claude-kit/skills/no-ai-slop ~/.claude/skills/no-ai-slop && ln -sfn ~/claude-kit/skills/archive ~/.claude/skills/archive
+mkdir -p ~/.claude/skills && ln -sfn ~/claude-kit/skills/meeting ~/.claude/skills/meeting && ln -sfn ~/claude-kit/skills/recap ~/.claude/skills/recap && ln -sfn ~/claude-kit/skills/close ~/.claude/skills/close && ln -sfn ~/claude-kit/skills/branches ~/.claude/skills/branches && ln -sfn ~/claude-kit/skills/where ~/.claude/skills/where && ln -sfn ~/claude-kit/skills/no-ai-slop ~/.claude/skills/no-ai-slop && ln -sfn ~/claude-kit/skills/archive ~/.claude/skills/archive && ln -sfn ~/claude-kit/skills/super-concise ~/.claude/skills/super-concise && ln -sfn ~/claude-kit/skills/visualize ~/.claude/skills/visualize
 ```
 
 ## Skills
@@ -30,6 +30,8 @@ The [Slash Commands page](https://claude.ai/artifact/MwUdunrUjNK3WnAZ6ii2zf) lis
 - `skills/close/` is `/close`. It checks for unsaved work, then removes the session's worktrees and branches and stops its dev servers.
 - `skills/archive/` is `/archive`. If no session has unsaved work, it archives this session and its sub-sessions. If one does, it asks whether to commit.
 - `skills/where/` is `/where`. It says which repo, worktree and branch the session is on, plus sync state, uncommitted files, the last commit and the PR.
+- `skills/super-concise/` is `/super-concise`. Replies turn to three lines at most, then ask whether to elaborate. Say "normal" to stop.
+- `skills/visualize/` is `/visualize`. It shows an answer as one simple flow or diagram, in chat or as an artifact.
 - `skills/no-ai-slop/` edits drafts to sound less like AI. By Peter Yang, MIT license.
 
 ## New project
